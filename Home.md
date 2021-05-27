@@ -48,12 +48,12 @@ If your project turn on minifyEnabled, add the following to the proguard file.
 
 ## 3.1 Download ZplayConfig.xml and add to you project assets
 
-<img src="resources\antiAddiction-ZplayConfig.jpg" alt="antiAddiction-ZplayConfig">
+![image](https://github.com/yumimobi/AASDKDemo-Android/blob/master/resources/antiAddiction-ZplayConfig.jpg)
 
 >[Download ZplayConfig.xml](https://github.com/yumimobi/AASDKDemo-Android/blob/master/app/src/main/assets/ZplayConfig.xml)
 
 ## 3.2 Configure the ZplayConfig.xml
-<img src="resources\antiAddiction-ZplayConfig1.png" alt="antiAddiction-ZplayConfig1">
+![image](https://github.com/yumimobi/AASDKDemo-Android/blob/master/resources/antiAddiction-ZplayConfig1.png)
 
 <div style="background-color:rgb(228,244,253);padding:10px;">
 <span style="color:rgb(62,113,167);">For the GameID, ChannelID parameters in the ZplayConfig.xml file, please contact Zplay products</span></div>
