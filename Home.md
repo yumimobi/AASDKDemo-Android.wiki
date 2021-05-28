@@ -1,3 +1,4 @@
+[See the Chinese Guide](https://github.com/yumimobi/AASDKDemo-Android)
 # 1. Get Started
 
 This guide is intended for publishers who want to integrate the AntiAddictionSystem.
