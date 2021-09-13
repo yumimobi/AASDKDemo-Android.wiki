@@ -19,7 +19,7 @@ add AntiAddictionSystem SDK adapters dependencies.
 ```groovy
 dependencies {
     // AntiAddictionSDK
-    implementation "io.github.yumimobi:antiaddiction:1.0.0"
+    implementation "io.github.yumimobi:antiaddiction:1.1.1"
 ｝
 ```
 
@@ -135,6 +135,16 @@ If your project turn on minifyEnabled, add the following to the proguard file.
             @Override
             public void onCurrentUserBanPay() {
                 //user not can pay
+            }
+
+            @Override
+            public void onCurrentChannelUserInfo(AgeGroup ageGroup) {
+                //current huawei, lenovo channel user age groupinfo
+                 
+                 // ageGroup: 
+                 // AgeGroup.unknown: not real-name authentication
+                 // AgeGroup.adult: adult
+                 // AgeGroup.nonage: nonage
             }
         });
 ```  
