@@ -19,7 +19,7 @@ add AntiAddictionSystem SDK adapters dependencies.
 ```groovy
 dependencies {
     // AntiAddictionSDK
-    implementation "io.github.yumimobi:antiaddiction:1.1.5"
+    implementation "io.github.yumimobi:antiaddiction:1.1.9"
 ｝
 ```
 
@@ -124,6 +124,8 @@ If your project turn on minifyEnabled, add the following to the proguard file.
                  // AgeGroup.unknown: not real-name authentication
                  // AgeGroup.adult: adult
                  // AgeGroup.nonage: nonage
+
+                  //if leftTime = 0 and isAuth = false，please show Real-name authentication by 4.3.2 interface
                  
             }
 
