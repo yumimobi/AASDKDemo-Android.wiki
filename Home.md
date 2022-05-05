@@ -41,7 +41,7 @@ If your project turn on minifyEnabled, add the following to the proguard file.
 
 ```groovy
 -keepattributes Exceptions,InnerClasses,Signature,Deprecated,SourceFile,LineNumberTable,*Annotation*,Synthetic,EnclosingMethod
--keep class com.android.antiaddiction.system.** { *;}
+-keep class com.android.antiaddiction.** { *;}
 ```
 
 
